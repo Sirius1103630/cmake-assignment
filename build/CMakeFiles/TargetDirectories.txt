@@ -1,0 +1,3 @@
+/home/sirius/cmake_assignment/build/CMakeFiles/hello_ma.dir
+/home/sirius/cmake_assignment/build/CMakeFiles/edit_cache.dir
+/home/sirius/cmake_assignment/build/CMakeFiles/rebuild_cache.dir
